@@ -1,0 +1,38 @@
+{
+    "name": "api-mocha-chai",
+    "version": "1.0.0",
+    "main": "logger.js",
+    "directories": {
+        "test": "test/**/*.test.js"
+    },
+    "scripts": {
+        "test": "mocha --config mocharc.js",
+        "test_spec": "node scripts/run-test-spec.js",
+        "extract_token": "node scripts/extract-bearer-token.js",
+        "test:zygarden:auth": "node scripts/zygarden-google-auth.mjs",
+        "test:zygarden": "playwright test tests/zygarden.login.test.js"
+    },
+    "devDependencies": {
+        "mocha": "11.7.5",
+        "mochawesome": "7.1.4"
+    },
+    "dependencies": {
+        "@faker-js/faker": "10.4.0",
+        "@playwright/test": "^1.59.1",
+        "api-mocha-chai": "file:",
+        "chai": "^6.2.2",
+        "cross-env": "10.1.0",
+        "date-fns":"4.1.0",
+        "dotenv": "^17.4.2",
+        "faker": "6.6.6",
+        "mocha-junit-reporter": "^2.2.1",
+        "mysql2": "3.22.3",
+        "playwright": "1.59.1",
+        "winston": "3.19.0",
+        "xml2js":"0.6.2"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": ""
+}
